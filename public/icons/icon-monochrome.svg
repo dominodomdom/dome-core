@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="DOME CORE Monochrome">
+  <!-- Symmetrical monochrome mark for Safari pinned tabs, Android themed icons, and monochrome surfaces -->
+  <polygon
+    points="512,184 796.06,348 796.06,676 512,840 227.94,676 227.94,348"
+    fill="none"
+    stroke="#000000"
+    stroke-width="34"
+    stroke-linejoin="miter"
+    stroke-miterlimit="4"
+  />
+
+  <!-- Six precision radial conduits -->
+  <g stroke="#000000" stroke-width="22" stroke-linecap="butt">
+    <line x1="512" y1="204" x2="512" y2="314" />
+    <line x1="778.7" y1="358" x2="635" y2="441" />
+    <line x1="778.7" y1="666" x2="683.4" y2="611" />
+    <line x1="512" y1="820" x2="512" y2="654" />
+    <line x1="245.3" y1="666" x2="340.6" y2="611" />
+    <line x1="245.3" y1="358" x2="389" y2="441" />
+  </g>
+
+  <!-- Concentric 3-arc vaulted control ring (explicit geometry) -->
+  <g fill="none" stroke="#000000" stroke-width="38" stroke-linecap="butt">
+    <path d="M 378.89 387.88 A 182 182 0 0 1 645.11 387.88" />
+    <path d="M 686.05 458.79 A 182 182 0 0 1 552.94 689.34" />
+    <path d="M 471.06 689.34 A 182 182 0 0 1 337.95 458.79" />
+  </g>
+
+  <!-- Perimeter vertex nodes -->
+  <g fill="#000000">
+    <circle cx="512" cy="184" r="30" />
+    <circle cx="796.06" cy="348" r="30" />
+    <circle cx="796.06" cy="676" r="30" />
+    <circle cx="512" cy="840" r="30" />
+    <circle cx="227.94" cy="676" r="30" />
+    <circle cx="227.94" cy="348" r="30" />
+  </g>
+
+  <!-- Central hexagonal core -->
+  <polygon
+    points="512,434 579.55,473 579.55,551 512,590 444.45,551 444.45,473"
+    fill="#000000"
+  />
+</svg>

@@ -47,6 +47,7 @@ import { QueueView } from "./components/QueueView";
 import { DeployedView } from "./components/DeployedView";
 import { SettingsView } from "./components/SettingsView";
 import { ConfirmDialog } from "./components/ConfirmDialog";
+import { PWAInstallButton } from "./components/PWAInstallButton";
 
 interface ToastMessage {
   id: number;
@@ -865,13 +866,20 @@ export default function App() {
     <div className="min-h-dvh bg-[#0B0F17] bg-[radial-gradient(ellipse_at_top,_rgba(37,99,235,0.08),_transparent_55%)] text-slate-100 flex flex-col lg:flex-row">
       {/* Desktop Sidebar */}
       <aside className="hidden lg:flex lg:w-64 lg:flex-col lg:fixed lg:inset-y-0 border-r border-slate-800/90 bg-[#0E131D]/90 backdrop-blur-md">
-        <div className="px-6 py-5 border-b border-slate-800/80">
-          <div className="text-lg font-bold tracking-tight text-white">
-            DOME CORE
+        <div className="px-5 py-5 border-b border-slate-800/80 flex items-center gap-3">
+          <img
+            src="/icons/icon.svg"
+            alt="DOME CORE"
+            className="h-9 w-9 shrink-0 rounded-xl"
+          />
+          <div className="min-w-0">
+            <div className="text-base font-bold tracking-tight text-white leading-tight">
+              DOME CORE
+            </div>
+            <p className="mt-0.5 text-xs text-slate-400 truncate">
+              Osobní AI & Schvalovací brána
+            </p>
           </div>
-          <p className="mt-1 text-xs text-slate-400">
-            Osobní AI & Schvalovací brána
-          </p>
         </div>
 
         <nav className="flex-1 px-3 py-4 space-y-1" aria-label="Hlavní navigace">
@@ -902,7 +910,8 @@ export default function App() {
           })}
         </nav>
 
-        <div className="p-4 border-t border-slate-800/80 space-y-2 text-xs text-slate-400">
+        <div className="p-4 border-t border-slate-800/80 space-y-2.5 text-xs text-slate-400">
+          <PWAInstallButton />
           <div className="flex items-center gap-2">
             <Webhook className="h-3.5 w-3.5 text-slate-400 shrink-0" />
             <span className="truncate">
@@ -921,7 +930,12 @@ export default function App() {
         {/* Top Bar (Mobile + Desktop) */}
         <header className="pt-safe border-b border-slate-800/80 bg-[#0B0F17]/85 backdrop-blur-md sticky top-0 z-30">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-14 sm:h-16 flex items-center justify-between gap-4">
-            <div className="flex items-center gap-3 min-w-0">
+            <div className="flex items-center gap-2.5 min-w-0">
+              <img
+                src="/icons/icon.svg"
+                alt="DOME CORE"
+                className="lg:hidden h-7 w-7 shrink-0 rounded-lg"
+              />
               <span className="lg:hidden text-base font-bold tracking-tight text-white whitespace-nowrap shrink-0">
                 DOME CORE
               </span>
@@ -934,6 +948,9 @@ export default function App() {
             </div>
 
             <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+              <div className="lg:hidden">
+                <PWAInstallButton compact />
+              </div>
               <span className="hidden sm:inline text-xs text-slate-400 whitespace-nowrap">
                 {webhookConfigured ? "Webhook aktivní" : "Lokální režim"}
               </span>

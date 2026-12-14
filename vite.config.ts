@@ -3,12 +3,43 @@ import react from '@vitejs/plugin-react';
 import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
+import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   return {
     plugins: [
       react(),
       tailwindcss(),
+      VitePWA({
+        registerType: 'autoUpdate',
+        manifest: false,
+        includeAssets: [
+          'favicon.ico',
+          'manifest.webmanifest',
+          'icons/icon.svg',
+          'icons/icon-monochrome.svg',
+          'icons/favicon.ico',
+          'icons/icon-32.png',
+          'icons/icon-96.png',
+          'icons/icon-144.png',
+          'icons/icon-152.png',
+          'icons/icon-180.png',
+          'icons/icon-192.png',
+          'icons/icon-512.png',
+          'icons/icon-1024.png',
+          'icons/icon-maskable-192.png',
+          'icons/icon-maskable-512.png',
+          'icons/icon-monochrome-512.png',
+        ],
+        workbox: {
+          globPatterns: ['**/*.{js,css,html,ico,png,svg,webmanifest,woff,woff2}'],
+          navigateFallbackDenylist: [/^\/api\//],
+        },
+        devOptions: {
+          enabled: true,
+          type: 'module',
+        },
+      }),
       // Copies src/assets into dist/ so root-relative URLs like
       // "/src/assets/images/..." (e.g. generate_image output) still resolve
       // in production builds. Do not remove.

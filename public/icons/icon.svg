@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="DOME CORE">
+  <defs>
+    <radialGradient id="coreGlow" cx="512" cy="512" r="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.38" />
+      <stop offset="48%" stop-color="#2589FF" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0B0E14" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- iOS-standard continuous rounded square base -->
+  <rect x="0" y="0" width="1024" height="1024" rx="224" ry="224" fill="#0B0E14" />
+  <rect x="10" y="10" width="1004" height="1004" rx="214" ry="214" fill="none" stroke="#1E293B" stroke-width="20" />
+
+  <!-- Outer symmetrical hexagonal architectural vault -->
+  <polygon
+    points="512,184 796.06,348 796.06,676 512,840 227.94,676 227.94,348"
+    fill="#151B26"
+    stroke="#DCE6F2"
+    stroke-width="28"
+    stroke-linejoin="miter"
+    stroke-miterlimit="4"
+  />
+
+  <!-- Six precision radial conduits linking outer frame to inner core -->
+  <g stroke="#526582" stroke-width="18" stroke-linecap="butt">
+    <line x1="512" y1="202" x2="512" y2="322" />
+    <line x1="780.5" y1="357" x2="646.2" y2="434.5" />
+    <line x1="780.5" y1="667" x2="676.5" y2="607" />
+    <line x1="512" y1="822" x2="512" y2="667" />
+    <line x1="243.5" y1="667" x2="347.5" y2="607" />
+    <line x1="243.5" y1="357" x2="377.8" y2="434.5" />
+  </g>
+
+  <!-- Inner core chamber moat -->
+  <circle cx="512" cy="512" r="196" fill="#0B0E14" />
+
+  <!-- Controlled ambient core luminance -->
+  <circle cx="512" cy="512" r="196" fill="url(#coreGlow)" />
+
+  <!-- Three active electric-blue inner feed conduits entering through the 3 precision gates -->
+  <g stroke="#38BDF8" stroke-width="16" stroke-linecap="round">
+    <line x1="670" y1="420.8" x2="619.4" y2="450" />
+    <line x1="354" y1="420.8" x2="404.6" y2="450" />
+    <line x1="512" y1="694" x2="512" y2="636" />
+  </g>
+
+  <!-- Concentric 3-arc vaulted DOME control ring (exact explicit geometry, cold electric blue) -->
+  <g fill="none" stroke="#2596FF" stroke-width="34" stroke-linecap="butt">
+    <path d="M 378.89 387.88 A 182 182 0 0 1 645.11 387.88" />
+    <path d="M 686.05 458.79 A 182 182 0 0 1 552.94 689.34" />
+    <path d="M 471.06 689.34 A 182 182 0 0 1 337.95 458.79" />
+  </g>
+
+  <!-- Six symmetrical perimeter network nodes at hexagon vertices -->
+  <g fill="#0B0E14" stroke="#E2E8F0" stroke-width="14">
+    <circle cx="512" cy="184" r="22" />
+    <circle cx="796.06" cy="348" r="22" />
+    <circle cx="796.06" cy="676" r="22" />
+    <circle cx="512" cy="840" r="22" />
+    <circle cx="227.94" cy="676" r="22" />
+    <circle cx="227.94" cy="348" r="22" />
+  </g>
+
+  <!-- Central precision CORE socket & geometric crystal -->
+  <circle cx="512" cy="512" r="88" fill="#151B26" stroke="#38BDF8" stroke-width="16" />
+  <polygon
+    points="512,456 560.5,484 560.5,540 512,568 463.5,540 463.5,484"
+    fill="#F8FAFC"
+  />
+</svg>
