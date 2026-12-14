@@ -1,0 +1,6 @@
+{
+  "name": "DOME CORE",
+  "description": "Osobní AI a exekuční rozhraní se schvalovací bránou, směrováním šablon a napojením na Google Apps Script webhook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
